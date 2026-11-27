@@ -1,7 +1,7 @@
 # Hi there 👋, I'm Kislaya Srivastava
 
 🚀 **Senior Technical Lead — AI/ML & Cloud Architecture**
-🏅 **AWS Certified Solutions Architect** (Professional in progress)
+🏅 **AWS Solutions Architect – Associate** (recertification in progress)
 💼 16+ years designing, building, and governing production cloud and AI systems
 ☁️ AWS | Terraform | Kubernetes | Python | GenAI/Bedrock | Observability | Security
 
@@ -14,6 +14,17 @@ I'm a hands-on cloud and AI architect. Over 16 years I've gone from writing prod
 I use GitHub as a working record of that: real reference implementations, not notebook demos — with IaC, tests, and a real deployment path behind each one.
 
 ---
+
+## 🌐 Open Source Contributions
+
+[![VoicEra merged PRs](https://img.shields.io/github/issues-search?query=org%3ACOSS-India%20is%3Apr%20is%3Amerged%20author%3Akislaya-aws-architect&label=merged%20PRs%20%C2%B7%20COSS-India&color=success)](https://github.com/pulls?q=org%3ACOSS-India+is%3Apr+is%3Amerged+author%3Akislaya-aws-architect)
+
+Core contributor to **[VoicEra](https://github.com/COSS-India/VoicEra)**, an open-source voice AI platform built as a Digital Public Good on India's BHASHINI infrastructure. My contributions, made through my org account [`@kislaya-aws-architect`](https://github.com/kislaya-aws-architect), include:
+
+- 🔒 **Privacy & security:** PII redaction for transcripts and runtime logs (spoken numbers, emails, dates), signed-token authentication for websocket agent connections
+- 📈 **Observability:** call-metrics telemetry fixes
+- ⚙️ **CI & supply chain:** Dependabot configuration, open-standards conformance checks (DPG Indicator 8)
+- 📚 **Governance docs:** CONTRIBUTING, CODE_OF_CONDUCT, Terms & Conditions
 
 ## 🔧 What I Work On
 
