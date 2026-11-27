@@ -58,12 +58,6 @@ Drop-in OpenTelemetry instrumentation for LLM calls — latency, token usage, an
 
 ---
 
-## 📊 GitHub Usage
-
-This profile holds production-shaped reference implementations and architecture experiments — each with real IaC, real tests, and documented design decisions, not just proof-of-concept code.
-
----
-
 ## 🔗 Connect
 
 - 💼 LinkedIn: [linkedin.com/in/kislaya-srivastava](https://www.linkedin.com/in/kislaya-srivastava)
